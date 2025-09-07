@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "targetDefaults": {
+    "build": {
+      "outputs": [
+        "{projectRoot}/bundles"
+      ],
+      "cache": true
+    },
+    "build:dev": {
+      "outputs": [
+        "{projectRoot}/bundles"
+      ],
+      "cache": true
+    }
+  }
+}
